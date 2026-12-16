@@ -1,6 +1,7 @@
 # Root clean-URL rewrites for /go jump pages
 /akile  /go/akile.html  200
 /attvps  /go/attvps.html  200
+/ba  /go/ba.html  200
 /bitz  /go/bitz.html  200
 /biu  /go/biu.html  200
 /blossom  /go/blossom.html  200
@@ -9,6 +10,8 @@
 /cl  /go/cl.html  200
 /cloudie  /go/cloudie.html  200
 /cmy  /go/cmy.html  200
+/cxy  /go/cxy.html  200
+/cyy  /go/cyy.html  200
 /easy  /go/easy.html  200
 /edn  /go/edn.html  200
 /eix  /go/eix.html  200
@@ -29,6 +32,7 @@
 /mie  /go/mie.html  200
 /niva  /go/niva.html  200
 /nm  /go/nm.html  200
+/ofo  /go/ofo.html  200
 /ohno  /go/ohno.html  200
 /oix  /go/oix.html  200
 /old  /go/old.html  200
