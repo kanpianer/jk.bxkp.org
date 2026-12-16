@@ -186,7 +186,7 @@
     "updatedAt": "2026-12-16"
   },
   "niva": {
-    "title": "NIVA Network",
+    "title": "!NIVA Network",
     "target": "https://niva.lol/r/xd02",
     "category": "airport",
     "updatedAt": "2026-12-16"
@@ -219,6 +219,12 @@
     "title": "老站",
     "target": "/#old",
     "category": "noble"
+  },
+  "ql": {
+    "title": "qianlink家宽云",
+    "target": "https://qianlink.link/?ref=TP5HQEYZ4A",
+    "category": "airport",
+    "updatedAt": "2026-12-16"
   },
   "qqpw": {
     "title": "!qq.pw",
